@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Даниил · Вертикальный монтаж</title>
+<meta name="description" content="Три примера короткого видео. Еда в кадре, 3D-десерт и анимированные субтитры для интервью.">
+<meta name="theme-color" content="#fff9ee">
+<meta property="og:title" content="Даниил · Три коротких ролика">
+<meta property="og:description" content="Две истории о еде и разговорный ролик с титрами. Монтаж, графика и звук.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://korenimbiryaa74-create.github.io/smeta-v-karmane/half.webp">
+<style>
+*{box-sizing:border-box}
+html{font:16px/1.45 Arial,"Helvetica Neue",sans-serif;color:#211d19;background:#fff9ee;scroll-padding-block:20px}
+body,figure,h1,h2,p{margin:0}
+main{width:min(94%,1060px);margin:auto}
+header,footer,.row,.who,.how{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{min-height:68px;border-bottom:1px solid #c9c1b4}
+.who b{letter-spacing:-.05em;font-size:23px}
+.who span{font-size:14px}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #ab2c18;outline-offset:3px}
+a:hover{color:#aa2419}
+.brand{width:24px;height:24px;transform:rotate(-18deg);background:linear-gradient(to right,#c4311f 0 43%,transparent 43% 57%,#c4311f 57% 100%);border-radius:100%}
+header a{font-size:15px}
+.intro{display:flex;justify-content:space-between;gap:18px;align-items:end;margin:32px 0 25px}
+h1{font-size:clamp(35px,5vw,56px);line-height:1;letter-spacing:-.055em;font-weight:700}
+.intro p{font-size:15px;color:#62584b;margin:0 0 2px}
+.collection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.1vw,30px)}
+figure{background:#211b16;border-radius:20px;overflow:hidden;isolation:isolate;line-height:0}
+video{display:block;width:100%;height:auto;object-fit:contain;aspect-ratio:9/16}
+.row{margin-top:17px}
+h2{font-size:clamp(23px,2.4vw,30px);letter-spacing:-.044em;line-height:1.04}
+.row span{font-size:14px;font-variant-numeric:tabular-nums;color:#60564a}
+article p{margin:10px 0 16px;color:#544d44;font-size:15px;line-height:1.47;max-width:37ch;text-wrap:pretty}
+article{min-width:0;display:flex;flex-direction:column;scroll-margin-top:16px}
+.how{margin-top:auto;justify-content:flex-start;gap:16px}
+button{color:white;min-height:43px;background:#25211e;border:none;border-radius:60px;padding:0 21px;font:600 15px/1 Arial,sans-serif;cursor:pointer}
+button:before{display:inline-block;content:'';border-block:6px solid transparent;border-left:10px solid #ffdb77;margin-right:8px;vertical-align:-1px}
+button[data-live]{background:#a82a19}
+button[data-live]:before{width:3px;height:11px;border:0;border-inline:3px solid #fff9ee}
+button:hover{background:#a82a19}
+.how a{font-size:14px}
+footer{align-items:flex-start;color:#635b50;font-size:13px;border-top:1px solid #c9c1b4;margin:32px 0;padding-top:20px}
+footer p{max-width:75ch}footer>a{flex-shrink:0}
+@media(min-width:801px) and (max-height:900px){main{width:min(94%,max(820px,102vh))}.intro{margin:22px 0}.intro h1{font-size:44px}header{min-height:56px}article p{font-size:14px;margin:9px 0 14px}}
+@media(max-width:800px){main{width:min(91%,560px)}.intro{display:block;margin:26px 0 18px}.intro p{margin-top:9px}.who span{display:none}.collection{display:flex;flex-direction:column;gap:36px}header{min-height:65px}article{width:min(100%,45svh);align-self:center}article p{font-size:16px;margin-bottom:12px}h2{font-size:28px}.row{margin-top:15px}.how{gap:20px}footer{display:block}footer p{margin:13px 0}}
+@media(max-width:359px){header a{font-size:13px}.who{gap:7px}.who b{font-size:21px}}
+@media(max-width:800px) and (orientation:landscape){article{width:min(100%,67vh)}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="who"><i class="brand"></i><b>Даниил</b><span>Монтаж и графика</span></div>
+ <a href="https://t.me/smetavkarmane?direct" rel="noopener noreferrer">Обсудить ролик ↗</a>
+</header>
+<section class="intro"><h1>Короткие ролики</h1><p>Два блюда и один разговор · 9∶16</p></section>
+<section class="collection" aria-label="Примеры монтажа">
+<article id="half">
+ <figure><video playsinline controls preload="metadata" poster="half.webp" src="half.mp4" aria-label="Пополам. У двух бургеров меняются местами половинки. Музыка и звуки кухни, без речи."></video></figure>
+ <div class="row"><h2>Пополам</h2><span>00:12</span></div>
+ <p>Хрустящая курица или сочные креветки? В финале два бургера меняются половинками в такт музыке.</p>
+ <div class="how"><button type="button" hidden>Смотреть</button><a href="half.mp4">Открыть MP4 ↗</a></div>
+</article>
+<article id="spoon">
+ <figure><video playsinline controls preload="metadata" poster="spoon.webp" src="spoon.mp4" aria-label="С чего начать? Малина, черника и шоколадный десерт в трёхмерной анимации. Музыка без речи."></video></figure>
+ <div class="row"><h2>С чего начать?</h2><span>00:13</span></div>
+ <p>Камера скользит от малины к глазури. На секунду слои десерта расходятся, и видно всю начинку. 3D-анимация.</p>
+ <div class="how"><button type="button" hidden>Смотреть</button><a href="spoon.mp4">Открыть MP4 ↗</a></div>
+</article>
+<article id="spoken">
+ <figure><video playsinline controls preload="metadata" poster="spoken.webp" src="spoken.mp4" aria-label="Речь и титры. Отрывок выступления на английском с русскими субтитрами."></video></figure>
+ <div class="row"><h2>Речь и титры</h2><span>00:18</span></div>
+ <p>Ключевые слова появляются в ритме речи. Русские субтитры помогают следить за рассказом без звука.</p>
+ <div class="how"><button type="button" hidden>Смотреть</button><a href="spoken.mp4">Открыть MP4 ↗</a></div>
+</article>
+</section>
+<footer>
+<p>Демонстрационные работы. Кадры бургеров с <a href="https://mixkit.co/free-stock-video/burger/">Mixkit</a> по <a href="https://mixkit.co/license/">бесплатной лицензии</a>. Фрагмент выступления <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Board_of_Trustees_2025_Election_Candidate_Statement_-_Ahmad_Ali_Karim.webm">Ahmad Ali Karim</a> с Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. Спикер не связан с проектом.</p>
+<a href="looks.html">Ещё две работы о моде ↗</a>
+</footer>
+</main>
+<script>
+const videos=[...document.querySelectorAll('video')];
+for(const v of videos){
+ const box=v.closest('article'), b=box.querySelector('button'), title=box.querySelector('h2').textContent;
+ b.hidden=false;
+ const update=()=>{
+   const running=!v.paused&&!v.ended;
+   b.toggleAttribute('data-live',running);
+   const name=running?'Пауза':v.ended?'Ещё раз':'Смотреть';
+   b.textContent=name;b.setAttribute('aria-label',name+' · '+title);
+ };
+ update();
+ v.addEventListener('play',()=>{videos.forEach(o=>{if(o!==v)o.pause()});update()});
+ v.addEventListener('pause',update);v.addEventListener('ended',update);
+ b.addEventListener('click',async()=>{
+   if(!v.paused){v.pause();return}
+   if(v.ended)v.currentTime=0;
+   try{await v.play();if(v.getBoundingClientRect().top<0||v.getBoundingClientRect().bottom>window.innerHeight)v.scrollIntoView({block:'center'})}
+   catch(e){v.focus()}
+ });
+}
+</script>
+</body></html>
