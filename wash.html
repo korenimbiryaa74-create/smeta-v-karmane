@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какой гель выгоднее? · Смета в кармане</title>
+<meta name="description" content="Посчитайте стоимость стирки для двух гелей. Введите цену, объём и дозировку с этикетки для одной и той же загрузки.">
+<meta name="theme-color" content="#f5f4ed">
+<style>
+*{box-sizing:border-box}html{background:#f5f4ed;color:#142340;font:16px/1.45 Arial,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}body{margin:0 auto;width:min(1084px,94%);padding:0 12px}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-color:#ec3c7c}a:focus-visible,button:focus-visible,input:focus-visible,video:focus-visible{outline:3px solid #6b67d5;outline-offset:3px}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+nav{padding:27px 0 18px;font-weight:700;font-size:.95rem}nav a:first-child{display:flex;gap:10px;align-items:center;text-decoration:none;letter-spacing:-.3px;font-size:1.04rem}nav svg{width:26px;height:28px}
+main{margin:20px auto 28px}h1{font-size:clamp(2.42rem,5.47vw,4.35rem);line-height:1.01;margin:0 0 12px;letter-spacing:-.065em;font-weight:750;text-wrap:balance}h1 em{font-family:Georgia,serif;font-weight:400;color:#036869;letter-spacing:-.065em}.lead{max-width:670px;margin:0;color:#425066;font-size:clamp(1.02rem,1.66vw,1.19rem);line-height:1.39}
+.flex{display:grid;grid-template-columns:1.78fr 1fr;gap:28px;margin-top:27px;align-items:start}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+fieldset{border:0;min-width:0;margin:0;border-radius:26px;padding:22px;background:#ffe0e8;color:#751438}fieldset+fieldset{background:#cff0ea;color:#075054}.top{display:flex;gap:6px;align-items:center;justify-content:space-between;margin-bottom:14px;font-weight:700}.top svg{width:36px;height:54px}.top span{font-size:1.38rem;letter-spacing:-.045em}
+label{display:block;color:#1b2840;font-size:.95rem;font-weight:600;line-height:1.25}label+label{margin-top:13px}
+input{display:block;background:transparent;border:none;width:100%;min-width:0;font:inherit;font-weight:700;font-size:1.18rem;line-height:1.2;color:#142340;padding:12px;border-radius:11px}
+.unit{display:flex;margin-top:6px;background:#fffc;border-radius:13px;align-items:center}.unit b{padding:0 14px 0 3px;color:#58606f;font-weight:500;white-space:nowrap}input[aria-invalid=true]{box-shadow:0 0 0 2px #bc1340}
+details{margin-top:20px;color:#33415a}summary{cursor:pointer;font-weight:700}details p{margin:9px 0 0}details p,footer{font-size:.94rem}
+output{display:block}.stat{margin-top:21px;padding-top:13px;border-top:1px solid #21213433}.stat strong{font-size:clamp(1.7rem,2.88vw,2.45rem);letter-spacing:-.053em;line-height:1.3;overflow-wrap:anywhere;display:block}.stat span{font-size:.94rem;display:block}
+.result{background:#142340;color:white;border-radius:23px;margin-top:16px;padding:20px 24px}.result label{display:flex;align-items:center;gap:10px;color:#f4f3fd;font-size:1rem;font-weight:400;flex-wrap:wrap}.result input{border:1px solid #8494ac;background:#26375a;width:84px;font-size:1.1rem;padding:10px;color:white;text-align:center}
+button{color:#f4f5ff;font:inherit;font-size:.95rem;text-decoration:underline;text-underline-offset:4px;cursor:pointer;background:transparent;padding:10px 0;border:none}
+#cost{font-size:clamp(1.8rem,3.8vw,3rem);letter-spacing:-.045em;color:#95f0e2;line-height:1.1;margin:17px 0 8px;display:block;overflow-wrap:anywhere}
+#note{margin:0;line-height:1.5;color:#fbfbff}#note b{font-weight:bold}
+aside{background:white;border-radius:26px;padding:15px;display:grid;grid-template-columns:1fr;align-items:center}figure{padding:0;margin:0}video{display:block;background:#b9cbda;width:100%;height:auto;max-height:620px;aspect-ratio:9/16;border-radius:15px;object-fit:contain}
+figcaption{font-size:.96rem;padding:16px 6px 6px;color:#414c62}figcaption b{display:block;margin-bottom:4px;color:#142340}
+footer{padding:22px 0 36px;border-top:1px solid #172e4a36;margin-top:35px}
+@media(min-width:1510px){main{margin-top:30px}}
+@media(max-width:875px){.flex{grid-template-columns:1fr;gap:25px}aside{justify-self:center;max-width:400px}video{max-width:342px;margin:auto}body{width:min(98%,760px)}}
+@media(max-width:530px){body{width:100%;padding:0 14px}.columns{gap:9px}fieldset{padding:15px 11px 16px;border-radius:18px}.top span{font-size:1.08rem}.top svg{width:24px;height:41px}nav{font-size:.82rem;padding:17px 0 15px}nav a:first-child{font-size:.94rem;gap:5px}nav svg{width:21px}main{margin-top:13px}.flex{margin-top:20px}.lead{font-size:1rem}label{font-size:.88rem}.unit b{padding-right:9px;font-size:.89rem}input{font-size:1.04rem;padding:11px 6px 11px 9px}.result{padding:17px}.stat span{font-size:.83rem}.stat strong{font-size:1.63rem}.result label{font-size:.91rem;gap:8px}.result input{width:62px;padding:10px 3px}.result button{font-size:.85rem}.row{gap:7px}.stat{margin-top:17px}h1{max-width:420px;letter-spacing:-.052em}}
+@media(max-width:360px){body{padding:0 10px}.top span{font-size:1rem}.result{padding:14px}fieldset{padding:14px 9px}.unit b{padding-right:6px}.row{gap:0}label{font-size:.82rem}.result button{font-size:.79rem}.stat strong{font-size:1.43rem}nav{gap:4px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="gel" viewBox="0 0 36 58"><g fill="currentColor"><rect x="11" y="1" width="14" height="11" rx="3"/><path d="M12 14h12v2c6 2 9 6 9 12v23q0 6-6 6H9q-6 0-6-6V28q0-9 9-12z"/></g><g stroke="white" fill="none" stroke-width="2.1"><circle cx="15" cy="38" r="6"/><circle cx="24" cy="31" r="3"/></g></symbol>
+</svg>
+<nav><a href="./"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#142340" d="M2 5h26v11Q28 24 15 29 2 24 2 16Z"/><path fill="none" stroke="#90e7d9" stroke-width="2.4" d="m8 13 5 5 9-9"/></svg>Смета в кармане</a><a href="https://t.me/smetavkarmane" rel="noopener noreferrer">Telegram ↗</a></nav>
+<main>
+<h1>Какой гель <em>выгоднее?</em></h1>
+<p class="lead">Сравните цену одной стирки. На обеих этикетках выберите дозировку для одинаковой загрузки, жёсткости воды и степени загрязнения.</p>
+<div class="flex">
+<div>
+<form autocomplete="off">
+<div class="columns">
+<fieldset aria-labelledby="name-a">
+<div class="top"><span id="name-a">Первый гель</span><svg aria-hidden="true" style="color:#d61c65"><use href="#gel"/></svg></div>
+<label>Цена бутылки<span class="unit"><input id="p1" inputmode="decimal" maxlength="10" value="900" aria-label="Цена первой бутылки, рубли"><b>₽</b></span></label>
+<label>Объём<span class="unit"><input id="v1" inputmode="decimal" maxlength="10" value="1500" aria-label="Объём первой бутылки, миллилитры"><b>мл</b></span></label>
+<label>На одну стирку<span class="unit"><input id="d1" inputmode="decimal" maxlength="9" value="50" aria-label="Расход первого геля, миллилитры"><b>мл</b></span></label>
+<output class="stat" id="a" for="p1 v1 d1"></output>
+</fieldset>
+<fieldset aria-labelledby="name-b">
+<div class="top"><span id="name-b">Второй гель</span><svg aria-hidden="true" style="color:#037d88"><use href="#gel"/></svg></div>
+<label>Цена бутылки<span class="unit"><input id="p2" inputmode="decimal" maxlength="10" value="1200" aria-label="Цена второй бутылки, рубли"><b>₽</b></span></label>
+<label>Объём<span class="unit"><input id="v2" inputmode="decimal" maxlength="10" value="2000" aria-label="Объём второй бутылки, миллилитры"><b>мл</b></span></label>
+<label>На одну стирку<span class="unit"><input id="d2" inputmode="decimal" maxlength="9" value="40" aria-label="Расход второго геля, миллилитры"><b>мл</b></span></label>
+<output class="stat" id="b" for="p2 v2 d2"></output>
+</fieldset>
+</div>
+<section class="result" aria-label="Сравнение расходов">
+<div class="row"><label>Число стирок<input id="count" inputmode="numeric" maxlength="4" value="30"></label><button type="reset">Вернуть пример</button></div>
+<div aria-live="polite" aria-atomic="true"><strong id="cost"></strong><p id="note"></p></div>
+</section>
+</form>
+<noscript>Для расчёта включите JavaScript. В примере первая стирка стоит 30 ₽, вторая 24 ₽. На 30 стирках разница составит 180 ₽.</noscript>
+<details><summary>Как мы считаем</summary>
+<p>Стоимость одной стирки равна цене бутылки, умноженной на разовую дозу и делённой на объём. 1,5 литра — это 1 500 мл. В примере 900 × 50 ÷ 1 500 = 30 ₽.</p>
+<p>Сравниваем стоимость израсходованного геля. Сумма на кассе может отличаться, если нужно купить целую бутылку. Остатки пригодятся при следующей стирке. Предполагаем, что оба геля подходят для вашей задачи. Округление применяем в конце расчёта.</p>
+</details>
+</div>
+<aside>
+<figure><video playsinline controls preload="metadata" poster="wash.webp" src="wash-gel.mp4" aria-label="Расчёт на двух условных флаконах. Музыка и звуки воды, без речи."></video>
+<figcaption><b>Две бутылки за 16 секунд</b>Цены и дозировки в видео условные. Замените цифры в калькуляторе данными с упаковок.</figcaption></figure>
+</aside>
+</div>
+</main>
+<footer><span>Значения остаются в вашем браузере.</span><a href="reels.html">Другие ролики ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const form=document.querySelector('form');
+const n=v=>v.toLocaleString('ru-RU',{maximumFractionDigits:2});
+const money=v=>v>0&&v<.005?'меньше 0,01 ₽':n(v)+' ₽';
+const read=(id,lim=1000000,int=false)=>{
+ const el=$(id),s=el.value.trim().replace(/[\u00A0\u202F ]/g,'').replace(',','.');
+ const x=Number(s);
+ const ok=(int?/^\d+$/:/^(?:\d+(?:\.\d{0,2})?|\.\d{1,2})$/).test(s)&&Number.isFinite(x)&&x>0&&x<=lim;
+ el.setAttribute('aria-invalid',String(!ok));
+ return ok?x:NaN;
+};
+function cost(i,id){
+ const p=read('p'+i),v=read('v'+i),d=read('d'+i);
+ const out=$(id),bad=d>v;
+ if(bad)$('d'+i).setAttribute('aria-invalid','true');
+ if(!Number.isFinite(p+v+d)||bad){out.textContent=bad?'Доза больше объёма бутылки':'Проверьте значения';return null}
+ const price=p*d/v;
+ const full=Math.floor(Math.round(v*100)/Math.round(d*100));
+ const label=full%10===1&&full%100!==11?'стирку':full%10>=2&&full%10<=4&&(full%100<12||full%100>14)?'стирки':'стирок';
+ out.replaceChildren(document.createElement('span'),document.createElement('strong'),document.createElement('span'));
+ out.firstChild.textContent='За одну стирку';
+ out.children[1].textContent=money(price);
+ out.lastChild.textContent='Хватит на '+n(full)+' '+label;
+ return price;
+}
+function update(){
+ const a=cost(1,'a'),b=cost(2,'b'),c=read('count',9999,true);
+ let h=$('cost'),s=$('note');
+ if(a===null||b===null||!c){h.textContent='Проверьте числа';s.textContent=!c?'Укажите целое число стирок от 1 до 9 999.':'Укажите положительные числа до миллиона с точностью до двух знаков после запятой. Проверьте объём и расход.';return}
+ const q=Math.abs(a-b),even=q<1e-8;
+ const cheaper=a<b?'Первый гель':'Второй гель';
+ h.textContent=even?'Стоимость равна':q*c<.005?'Разница меньше 0,01 ₽':'Экономия '+money(q*c);
+ s.textContent='Первый гель обойдётся в '+money(c*a)+', второй в '+money(c*b)+'. '+(even?'Цена одной стирки одинакова.':q<.005?cheaper+' чуть выгоднее.':cheaper+' дешевле на '+money(q)+' за стирку.');
+}
+form.addEventListener('input',update);form.addEventListener('reset',()=>setTimeout(update,0));form.addEventListener('submit',e=>e.preventDefault());update();
+</script>
+</body></html>
+
