@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аренда кофейни · Сравнение двух залов</title>
+<meta name="description" content="Сколько стоит квадратный метр зала в двух помещениях? Сравните месячную аренду, общую площадь и площадь для гостей. Бесплатный калькулятор работает без регистрации.">
+<style>*{box-sizing:border-box}
+:root{--ink:#30251e;--bean:#512f24;--red:#98301f;--cream:#f6f1e7;--line:#dcd3c4;--green:#16493e;--gold:#ffca80;--acid:#d4eaa7}
+html{background:var(--cream);color:var(--ink);font:16px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}body{max-width:1176px;padding:0 36px 36px;margin:auto}button,input{font:inherit;color:inherit}button,summary{cursor:pointer;touch-action:manipulation}button{border:0;background:none;font-weight:650;font-size:15px;line-height:1.25}button:focus-visible,summary:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #bc6e13;outline-offset:3px}
+header,footer,.brand,.intro,.tools,.name,.sheet .key,.rates,.result,.tools button,.fields label span,nav{display:flex;align-items:center;justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line);font-size:14px;color:#675b4e}.brand{gap:10px;font-weight:740;font-size:18px;color:var(--green);letter-spacing:-.7px}.brand svg{width:37px}.intro{gap:28px;align-items:end;margin:32px 0 15px}.intro p{font-size:17px;color:#544338;width:399px;margin:0 0 4px;line-height:1.46}
+h1,h2,p{margin:0}h1{font:500 clamp(42px,5.1vw,68px)/.99 Georgia,'Times New Roman',serif;color:#38251a;letter-spacing:-2.7px}em{color:var(--green)}.tools{justify-content:flex-end;gap:18px;margin:12px 0}.tools button{padding:5px 1px;color:var(--green);gap:7px}.tools svg{stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:18px}.tools button:hover,a:hover{text-decoration:underline;text-underline-offset:4px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}.shop{--fg:#17493e;--light:#d5e6ae;--floor:#d5e6ae;--seat:#96b276;border:1px solid var(--line);background:#fffdf9;border-radius:22px;padding:20px;box-shadow:0 3px 1px #49231506}
+#card_b{--fg:#69351d;--light:#ffcf99;--floor:#ffcf99;--seat:#dba068}
+.name{justify-content:start;gap:12px;color:var(--fg)}.name h2{font-size:20px;letter-spacing:-.65px}.name span:first-child{width:34px;height:34px;display:grid;place-items:center;background:var(--fg);color:white;border-radius:50%;font-weight:750}.kpi{font-weight:700;font-size:15px;margin-left:auto}
+.sheet{margin:10px 0 16px}.sheet svg{width:100%;display:block;height:auto}.key{font-size:14px;color:#53473b;font-weight:560;gap:6px;flex-wrap:wrap}.key span{display:inline-flex;align-items:center;gap:7px;line-height:1.35}.key span:before{content:'';border-radius:3px;width:13px;height:13px;background:var(--light);border:1px solid var(--seat);flex:none}.key .backkey:before{background:repeating-linear-gradient(130deg,#efe8dc 0px,#efe8dc 3px,#c3b9ab 3px,#c3b9ab 5px);border-color:#a79c8f}.fields{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}.long{grid-column:1/-1}.fields label{font-size:14px;font-weight:650;line-height:1.3}.fields label span{gap:4px;margin-top:5px;background:white;border-radius:11px;border:1px solid #c8bfae;font-size:17px;line-height:1;letter-spacing:0;padding:0 13px 0 0;font-weight:470;color:#635549}
+.fields input{padding:12px 0 12px 13px;font-size:20px;min-width:0;width:100%;border:0;border-radius:11px;line-height:1.05;font-weight:680;letter-spacing:-.3px;font-variant-numeric:tabular-nums;background:none;color:var(--ink)}
+.fields label span:focus-within{box-shadow:inset 0 0 0 2px var(--fg);border-color:var(--fg)}.fields input:focus{outline:none}.fields input[aria-invalid=true]{color:var(--red)}p[role=status]{color:var(--red);font-weight:660;font-size:15px;margin-top:12px}
+.adjust{margin:15px 0 7px;font-size:14px;color:#53473b}.adjust input{padding:0;width:100%;height:28px;margin:0;cursor:grab;accent-color:var(--fg);display:block}.rates{align-items:start;gap:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.rates div{background:#f2eee7;border-radius:13px;padding:11px 14px;min-height:84px;align-self:stretch}.rates div:last-child{background:var(--light);color:var(--fg)}.rates span{display:block;font-size:14px}.rates strong{display:block;letter-spacing:-1px;font-size:clamp(21px,2.1vw,28px);font-variant-numeric:tabular-nums;line-height:1.17;margin-top:5px;overflow-wrap:anywhere;white-space:normal}
+.result{border-radius:22px;background:#124439;color:#fff8e6;margin:22px 0 15px;gap:40px;padding:30px 34px}.verdict{width:45%}.result h2{font:500 36px/1.08 Georgia,serif;letter-spacing:-1px;margin-top:7px;overflow-wrap:anywhere}.eyebrow{font-weight:690;font-size:14px;color:var(--gold)}.delta{flex:1;overflow-wrap:anywhere}.delta p+p{margin-top:8px;color:#e3efcc}details{padding:14px 0}summary{font-size:17px;font-weight:650;color:var(--green)}details p{max-width:83ch;margin-top:12px}.formula{font-size:15px;color:var(--green);font-weight:660}footer{margin-top:12px;padding-top:20px;font-size:14px;color:#655951;border-top:1px solid var(--line);flex-wrap:wrap;gap:15px}nav{gap:18px;flex-wrap:wrap}a{color:var(--green);text-decoration:none;font-weight:690}
+@media(max-width:955px){body{padding:0 18px 22px}.intro p{width:40%;font-size:15px}.cards{gap:14px}.shop{padding:16px}.key,.rates span,.adjust,.fields label{font-size:13px}.rates div{padding:11px}.rates strong{font-size:21px}.name{gap:8px}.name h2{font-size:18px}.kpi{font-size:14px}.result{padding:24px;gap:24px}.result h2{font-size:32px}}
+@media(max-width:755px){body{max-width:568px;padding:0 14px 24px}header{font-size:12px;height:60px}.brand{font-size:16px;gap:6px}.brand svg{width:29px}h1{font-size:clamp(34px,9vw,48px);letter-spacing:-1.6px}.intro{display:block;margin:22px 0 0}.intro p{margin:11px 0 0;width:100%}.tools{margin:9px 0 10px;justify-content:space-between;gap:4px}.tools button{font-size:14px}.cards{grid-template-columns:1fr;gap:18px}.fields{gap:10px}.result{display:block;padding:20px}.verdict{width:auto}.result h2{margin-bottom:14px}.rates strong{font-size:clamp(18px,5vw,25px)}.rates div{min-height:72px}.name h2{font-size:18px}.fields input{font-size:18px}.rates span{line-height:1.25}nav{gap:15px}}
+@media(max-width:380px){header>span{display:none}.kpi{font-size:12px}.name h2{font-size:16px}.name span:first-child{width:27px;height:27px;font-size:14px}.shop{padding:12px}.key,.rates span{font-size:12px}.rates div{padding:8px}.fields label{font-size:12px}.fields label span{padding-right:7px}.fields input{padding-left:8px}.adjust{font-size:12px}.tools button{font-size:13px}.result h2{font-size:27px}.delta{font-size:15px}}
+@media print{@page{size:A4;margin:13mm}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{background:white}body{margin:0;padding:0;max-width:none}header{height:44px}.brand{font-size:14px}.tools,.adjust,nav,footer,details{display:none}.intro{display:flex;margin:14px 0}h1{font-size:34px;letter-spacing:-1px}.intro p{width:44%;font-size:13px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.shop{padding:12px}.rates div{padding:8px}.rates strong{font-size:18px}.fields input{font-size:16px}.fields label,.key,.rates span{font-size:12px}.name h2{font-size:16px}.kpi{font-size:12px}.rates{margin-top:14px}.result{display:flex;padding:20px;gap:16px}.result h2{font-size:25px}.verdict{width:40%}.delta{font-size:14px}}input[disabled]{cursor:not-allowed}button[disabled]{cursor:default;opacity:.5}.rates strong.wide{font-size:clamp(16px,1.3vw,19px);letter-spacing:-.4px}.fields input.wide{font-size:15px;letter-spacing:-.25px}.fields input[data-large="true"]{font-size:13px;letter-spacing:-.55px}.result p,.result h2,.formula p,.fields,.rates>div{min-width:0;overflow-wrap:anywhere}@media(max-width:415px){.fields input.wide{padding-left:6px;letter-spacing:-.5px}.fields input[data-large="true"]{font-size:12px;padding-left:4px}.rates strong.wide{font-size:16px}}.fields label span{overflow-wrap:normal;white-space:nowrap}.fields input{max-width:100%;flex:1 1 0%}.adjust input:disabled{opacity:.6}.adjust label{display:block}</style>
+</head><body>
+<header>
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#17493e"/><path d="M11,8H29V32L25,29L20,32L15,29L11,32Z" fill="#fff4d8"/><path d="M15,14H25M15,19H22M15,24H19" fill="none" stroke="#17493e" stroke-width="2.5"/><circle cx="27" cy="24" r="4.3" fill="#e99d5d"/></svg>Смета в кармане</div>
+<span>Учебный пример</span>
+</header>
+<main>
+<div class="intro"><h1>Сколько стоит<br> метр <em>вашего зала?</em></h1>
+<p>В примере ставка за&nbsp;м² одинаковая, а места для гостей в одной кофейне больше. Введите свои цифры и сравните, во&nbsp;сколько обойдётся метр зала.</p></div>
+<div class="tools"><button id="reset" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 11.6 6M4 4v6h6"/></svg>Вернуть пример</button><button type="button" id="print"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 7V3h12v4M5 18H2V8h20v10h-3M6 14h12v7H6zM17 11h1"/></svg>Печать / PDF</button></div>
+<div class="cards"><section class="shop" id="card_a" aria-labelledby="name_a">
+<div class="name"><span aria-hidden="true">А</span><h2 id="name_a">Помещение А</h2><span class="kpi" id="share_a"></span></div>
+<div class="sheet"><svg id="map_a" viewBox="0 0 540 181" aria-hidden="true"></svg>
+<div class="key"><span class="mainkey" id="hall_a"></span><span class="backkey" id="rest_a"></span></div></div>
+<div class="fields">
+<label class="long">Аренда за месяц<span><input inputmode="decimal" id="p_a" maxlength="17" type="text" autocomplete="off" spellcheck="false" aria-describedby="warn_a"> ₽</span></label>
+<label>Площадь всего<span><input id="t_a" inputmode="decimal" type="text" maxlength="13" autocomplete="off" spellcheck="false" aria-describedby="warn_a"> м²</span></label>
+<label>Подсобные зоны<span><input id="s_a" type="text" inputmode="decimal" maxlength="13" autocomplete="off" spellcheck="false" aria-describedby="warn_a"> м²</span></label>
+</div>
+<p role="status" id="warn_a" hidden></p>
+<div class="adjust"><label for="slider_a">Изменить площадь подсобных зон</label><input id="slider_a" type="range" min="0" max="5999" value="1800" step="1"></div>
+<div class="rates"><div><span>Метр общей площади</span><strong id="rate_a"></strong></div><div><span>Метр зала</span><strong id="actual_a"></strong></div></div>
+</section>
+<section class="shop" id="card_b" aria-labelledby="name_b">
+<div class="name"><span aria-hidden="true">Б</span><h2 id="name_b">Помещение Б</h2><span class="kpi" id="share_b"></span></div>
+<div class="sheet"><svg id="map_b" viewBox="0 0 540 181" aria-hidden="true"></svg>
+<div class="key"><span class="mainkey" id="hall_b"></span><span class="backkey" id="rest_b"></span></div></div>
+<div class="fields">
+<label class="long">Аренда за месяц<span><input inputmode="decimal" id="p_b" maxlength="17" type="text" autocomplete="off" spellcheck="false" aria-describedby="warn_b"> ₽</span></label>
+<label>Площадь всего<span><input id="t_b" inputmode="decimal" type="text" maxlength="13" autocomplete="off" spellcheck="false" aria-describedby="warn_b"> м²</span></label>
+<label>Подсобные зоны<span><input id="s_b" type="text" inputmode="decimal" maxlength="13" autocomplete="off" spellcheck="false" aria-describedby="warn_b"> м²</span></label>
+</div>
+<p role="status" id="warn_b" hidden></p>
+<div class="adjust"><label for="slider_b">Изменить площадь подсобных зон</label><input id="slider_b" type="range" min="0" max="5999" value="1800" step="1"></div>
+<div class="rates"><div><span>Метр общей площади</span><strong id="rate_b"></strong></div><div><span>Метр зала</span><strong id="actual_b"></strong></div></div>
+</section></div>
+<section class="result" aria-live="polite" aria-atomic="true">
+<div class="verdict"><span class="eyebrow">Сравнение за месяц</span><h2 id="short"></h2></div>
+<div class="delta"><p id="one"></p><p id="two"></p></div>
+</section>
+<details id="more"><summary>Как проверить расчёт</summary>
+<p>В строку «Подсобные зоны» внесите суммарную площадь кухни, туалета, склада и всех других мест, которые не входят в зал для гостей. Обе площади нужно измерять по одному принципу. На схеме показаны пропорции одного помещения. Расстановка мебели условная.</p>
+<p>За оба показателя отвечает одна месячная сумма. Если в неё нужно включить фиксированную плату за обслуживание, прибавьте её к аренде для обоих вариантов. Ремонт, посещаемость, сезонность и выручку этот калькулятор не учитывает.</p>
+<div class="formula"><p id="ma"></p><p id="mb"></p></div><p>Разницу считаем до округления ставок. Если результат меньше копейки, указываем это отдельно. Для сравнения в процентах за основу берём более высокую ставку.</p>
+</details>
+</main><footer><span>Ваши цифры остаются в этой вкладке.</span><nav><a target="_self" href="https://korenimbiryaa74-create.github.io/smeta-v-karmane/coffee.html" id="coffee">Выручка за смену</a><a href="https://korenimbiryaa74-create.github.io/smeta-v-karmane/" id="back">Редактор смет</a></nav></footer>
+<noscript>Для расчёта включите JavaScript в браузере.</noscript>
+<script>'use strict';
+const by=id=>document.getElementById(id), unit=(id,tag)=>by(id+'_'+tag);
+const unitNames={a:'А',b:'Б'},examples={a:[9000000,6000,1800],b:[9900000,6600,1200]};
+const maxPay=99999999999, maxArea=99999999;
+function read(s,max){
+ const raw=String(s).trim();
+ if(!/^(?:\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+)(?:[,.]\d{1,2})?$/.test(raw))return null;
+ const [n,k='']=raw.replace(/[ \u00a0\u202f]/g,'').split(/[,.]/);
+ const amount=Number(n)*100+Number(k.padEnd(2,'0'));
+ return Number.isSafeInteger(amount)&&amount<=max?amount:null;
+}
+function fmt(c,scale=100){
+ const n=BigInt(c),q=BigInt(scale);
+ const m=(n/q).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+ return m+(n%q?','+(n%q).toString().padStart(String(scale).length-1,'0').replace(/0+$/,''):'');
+}
+function roundDiv(p,q){
+ const big=BigInt(p),base=BigInt(q);
+ return (big*2n+base)/(base*2n);
+}
+const sums=c=>fmt(c)+'\u00a0₽',areas=a=>fmt(a)+'\u00a0м²';
+const fee=(n,d=1n)=>n>0n&&roundDiv(n,d)===0n?'< 0,01\u00a0₽':sums(roundDiv(n,d));
+function model(p,t,s){
+ if(![p,t,s].every(Number.isSafeInteger)||p<0||t<=0||s<0||t<=s||p>maxPay||t>maxArea)return null;
+ const h=t-s,price=BigInt(p)*100n;
+ return {p,t,s,h,total:fee(price,BigInt(t)),rate:fee(price,BigInt(h)),share:fmt(roundDiv(BigInt(h)*10000n,BigInt(t)))};
+}
+function pair(a,b){
+ if(!a||!b)return null;
+ const an=BigInt(a.p)*BigInt(b.h),bn=BigInt(b.p)*BigInt(a.h);
+ const delta=an>bn?an-bn:bn-an,base=an>bn?an:bn;
+ const gain=base?roundDiv(delta*10000n,base):0n;
+ const amount=fee(delta*100n,BigInt(a.h)*BigInt(b.h));
+ const percent=gain===0n&&delta>0n?'< 0,01':gain===10000n&&delta<base?'> 99,99':fmt(gain);
+ return {low:an<bn?'А':an>bn?'Б':'',premium:a.p-b.p,amount,percent};
+}
+function plan(id,info){
+ const paper=unit("map",id);
+ if(!info){paper.innerHTML='<rect x="4" y="5" width="532" height="170" rx="8" fill="#f3efe8"/><text x="270" y="96" font-size="18" text-anchor="middle" fill="#756353">Проверьте значения</text>';return}
+ const W=520,H=160,h=W*info.h/info.t,divider=h+10,w=W-h;
+ const tiled=id+'tile',lines=id+'line',seat=id+'seat',leaf=id+'leaf';
+ const parts=[`<defs>
+ <pattern id="${tiled}" width="20" height="20" patternUnits="userSpaceOnUse" x="10" y="10"><path d="M20 0H0V20" fill="none" stroke="var(--fg)" opacity=".16" stroke-width="1"/></pattern>
+ <pattern id="${lines}" width="11" height="11" patternUnits="userSpaceOnUse" x="10" y="10"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#bab1a3" opacity=".58" stroke-width="1.5"/></pattern>
+ <g id="${seat}" stroke="var(--fg)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g fill="var(--seat)">
+ <path d="M-8 -14v-7q0 -5 5 -5h6q5 0 5 5v7zM-8 14v7q0 5 5 5h6q5 0 5 -5v-7z"/>
+ <path d="M-8 -22h16M-8 22h16"/></g><circle cx="0" cy="0" r="15" fill="#fffdf3"/><g stroke-width="1.3"><circle cx="-4" cy="-4" r="4" fill="var(--light)"/><path d="M-4 -8v-2M6 4l3 2M0 6l7 -6"/></g></g>
+ <g id="${leaf}" fill="#f8f2d5" stroke="var(--fg)" stroke-width="1.4">
+ <circle r="9" fill="#fff4dd"/>${[0,62,122,177,245,309].map(deg=>'<path transform="rotate('+deg+')" d="M0 2C-6 -4 -4 -10 1 -13Q7 -5 0 2Z" fill="var(--seat)"/>').join('')}<circle r="2" fill="var(--fg)"/></g></defs>
+ <rect x="10" y="10" width="520" height="160" fill="#f3ede4"/><rect x="10" y="10" width="520" height="160" fill="url(#${lines})"/>
+ <rect x="10" y="10" width="${h}" height="160" fill="var(--floor)"/><rect x="10" y="10" width="${h}" height="160" fill="url(#${tiled})"/>`];
+ if(h>=40){
+ parts.push(`<use href="#${leaf}" x="31" y="30"/><use href="#${leaf}" x="31" y="150"/>`);
+ }
+ const count=Math.floor((h-24)/70);
+ for(let i=0;i<count;i++){
+ const x=(h-25)*(i+.5)/count+35;
+ for(const y of [51,129])parts.push(`<use href="#${seat}" x="${x.toFixed(2)}" y="${y}" transform="rotate(${(i+y)%3===0?90:0},${x.toFixed(2)},${y})"/>`);
+ }
+ if(w>=42){
+ const n=Math.max(1,Math.floor((w-16)/38));const bw=(w-20)/n;
+ for(let i=0;i<n;i++){
+ let x=divider+10+bw*i;
+ for(const y of [22,133])parts.push(`<rect x="${x}" y="${y}" width="${bw-1}" height="25" rx="2" fill="#fffaf4" stroke="#7f7365" stroke-width="1.7"/><path d="M${x+4} ${y+5}l${bw-9} 15M${x+4} ${y+20}l${bw-9} -15" fill="none" stroke="#bdb09d" stroke-width="1.3"/>`);
+ }
+ if(w>=64)parts.push('<path d="M518 63v54h-22V63zM507 63v54M496 81h22M496 99h22" stroke="#817365" fill="#fffaf0" stroke-width="1.6"/>')
+ }
+ if(w>2&&h>2){
+ parts.push(`<path d="M${divider} 10V73M${divider} 107v63" stroke="#504536" stroke-width="4"/>`);
+ if(w>38)parts.push(`<path d="M${divider} 107h34a34 34 0 0 0 -34 -34" stroke="#786e5e" fill="none" stroke-width="1.5"/>`);
+ }
+ parts.push('<rect x="10" y="10" width="520" height="160" fill="none" stroke="#504536" stroke-width="5.5" stroke-linejoin="round"/>');
+ if(h>=40)parts.push('<path d="M5 72H15V108H5Z" fill="#fffdf9"/><path d="M10 108h34a34 34 0 0 0 -34 -34" fill="none" stroke="var(--fg)" stroke-width="1.5"/>');
+ if(h>84){
+ const size=(h-30)/Math.max(1,Math.floor(h/90));
+ for(let i=0;i<Math.max(1,Math.floor(h/90));i++) parts.push(`<path d="M${30+i*size} 8h${size-12}v4H${30+i*size}zM${30+i*size} 168h${size-12}v4H${30+i*size}z" stroke="var(--fg)" stroke-width="1.2" fill="white"/>`);
+ }
+ paper.innerHTML=parts.join('');
+}
+const tags=['a','b'],fields=['p','t','s'],store={a:null,b:null};
+function draw(id){
+ const values=fields.map((f,i)=>read(unit(f,id).value,i?maxArea:maxPay));
+ const [p,t,s]=values,info=model(p,t,s),slider=unit('slider',id);
+ const bad=p===null?'p':t===null||t===0?'t':s===null||s>=t?'s':'';
+ const warn=unit('warn',id);
+ warn.textContent=bad==='p'?'Введите аренду от 0 до 999 999 999,99 ₽. Допустимы две цифры после запятой.':bad==='t'?'Введите площадь от 0,01 до 999 999,99 м².':bad==='s'?s===null?'Введите площадь подсобных зон от нуля, не более двух цифр после запятой.':'Оставьте для гостей больше нуля квадратных метров.':'';
+ warn.hidden=!bad;
+ for(const f of fields)unit(f,id).setAttribute('aria-invalid',String(bad===f));
+ slider.disabled=!t||t===1;
+ if(t){slider.max=String(t-1);slider.value=String(Math.min(s||0,t-1))}
+ slider.setAttribute('aria-valuetext',t?areas(Number(slider.value)):'Общая площадь не указана');
+ unit('hall',id).textContent='Зал '+(info?areas(info.h):'—');
+ unit('rest',id).textContent='Остальное '+(info?areas(s):'—');
+ unit('share',id).textContent=info?'Зал '+(info.share==='0'?'< 0,01':info.share==='100'&&s>0?'> 99,99':info.share)+' %':'';
+ unit('rate',id).textContent=info?info.total:'—';
+ unit('actual',id).textContent=info?info.rate:'—';
+ by('m'+id).textContent=info?'Вариант '+unitNames[id]+'. '+areas(t)+' − '+areas(s)+' = '+areas(info.h)+' для гостей. '+sums(p)+' ÷ '+areas(info.h)+' ≈ '+info.rate+' за м² зала.':'Вариант '+unitNames[id]+'. Проверьте числа.';
+ for(const key of ['rate','actual']){const el=unit(key,id);el.classList.toggle('wide',el.textContent.length>11)}
+ for(const key of fields){const el=unit(key,id);el.classList.toggle('wide',key!=='p'&&el.value.length>=8);el.dataset.large=key!=='p'&&el.value.length>9?'true':'false'}
+ plan(id,info);store[id]=info;
+}
+function compare(){
+ const a=store.a,b=store.b,r=pair(a,b);
+ if(!r){
+ by('short').textContent='Проверьте поля выше';by('one').textContent='Чтобы сравнить варианты, заполните оба расчёта.';by('two').textContent='';by('print').disabled=true;return;
+ }
+ by('print').disabled=false;
+ by('short').textContent=r.low?'Метр зала дешевле в помещении '+r.low:'Метр зала стоит одинаково';
+ const perc=r.percent.startsWith('<')?'меньше 0,01':r.percent.startsWith('>')?'больше 99,99':r.percent;
+ by('one').textContent=r.low?'Разница за квадратный метр зала — '+(r.amount.startsWith('<')?'меньше 0,01 ₽':r.amount)+' ('+perc+' %).':'По обоим вариантам на один квадратный метр зала приходится '+a.rate+' в месяц.';
+ const who=r.premium<0?'Б':'А';
+ const hs=a.h===b.h?'Площадь залов одинакова.':'В '+(a.h>b.h?'А':'Б')+' для гостей на '+areas(Math.abs(a.h-b.h))+' больше.';
+ by('two').textContent=(!r.premium?'Аренда одинакова. ':'Аренда всего помещения '+who+' дороже на '+sums(Math.abs(r.premium))+' в месяц. ')+hs;
+}
+function loadDemo(){
+ for(const id of tags){
+ fields.forEach((f,i)=>{unit(f,id).value=fmt(examples[id][i])});
+ draw(id)
+ }compare();
+}
+for(const id of tags){
+ unit('slider',id).addEventListener('input',e=>{unit('s',id).value=fmt(Number(e.target.value));draw(id);compare()});
+ fields.forEach((f,i)=>{
+ const el=unit(f,id);
+ el.addEventListener('input',()=>{draw(id);compare()});
+ el.addEventListener('blur',()=>{const v=read(el.value,i?maxArea:maxPay);if(v!==null){el.value=fmt(v);draw(id)}});
+ el.addEventListener('keydown',e=>{if(e.key==='Enter')el.blur()});
+ });
+}
+by('reset').addEventListener('click',loadDemo);
+by('print').addEventListener('click',()=>window.print());
+loadDemo();</script></body></html>
