@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Час работы · Смета в кармане</title>
+<meta name="description" content="Сколько стоит час работы над серией роликов с учётом плана съёмки, монтажа, публикаций и ответов на комментарии.">
+<style>*{box-sizing:border-box}
+:root{--ink:#30251e;--bean:#512f24;--red:#98301f;--cream:#f6f1e7;--line:#dcd3c4;--green:#16493e;--gold:#ffca80;--acid:#ebfe83;--muted:#6b5b4c}
+html{background:var(--cream);color:var(--ink);font:16px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif}body{max-width:1140px;padding:0 36px 22px;margin:auto}button,input{font:inherit;color:inherit}button,summary{cursor:pointer;touch-action:manipulation}button{border:0;background:none;font-weight:650;font-size:15px;line-height:1.25}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #bc6e13;outline-offset:3px}
+header,footer,.brand,.intro,.tools,.section,.hero,.per,.tools button,.legend,.floorL{display:flex;align-items:center;justify-content:space-between}
+header{height:67px;border-bottom:1px solid var(--line);font-size:14px;color:#675b4e}.brand{gap:10px;font-weight:740;font-size:18px;color:var(--green);letter-spacing:-.7px}.brand svg{width:37px}.intro{gap:18px;align-items:end;margin:28px 0 15px}.intro p{font-size:16px;max-width:335px;color:var(--muted);margin:0 0 4px}h1{font:normal clamp(40px,4.2vw,62px)/1.07 Georgia,'Times New Roman',serif;letter-spacing:-.045em;margin:0}h1 em{color:var(--green)}.tools{justify-content:end;gap:12px;margin:21px 0 14px}.tools button{padding:9px 13px;border:1px solid var(--line);border-radius:11px;gap:8px}.tools svg{width:17px;stroke:currentColor;fill:none;stroke-width:1.8}.tools button:hover{background:#fffaf0}.layout{display:grid;grid-template-columns:1.21fr 1fr;gap:17px}.layout>*{min-width:0}
+.params{display:flex;flex-direction:column;gap:14px}
+section,aside{background:#fffdf7;border-radius:22px;border:1px solid #e6dece;padding:22px 24px}section:last-child{flex-grow:1}.section{gap:11px;justify-content:start;margin-bottom:19px}.section>span{display:block;color:var(--green);font-size:13px;font-weight:770;padding:4px 8px;border-radius:9px;background:#dce7dc}h2{font-size:21px;letter-spacing:-.55px;line-height:1.17;margin:0}
+.triple{display:grid;grid-template-columns:1.24fr .87fr 1fr;gap:12px}.triple>label{display:flex;flex-direction:column;justify-content:space-between;gap:7px;min-width:0;font:600 14px/1.25 system-ui}.field{display:flex;align-items:center;gap:7px}.field>*{min-width:0}.field input{width:100%;height:44px;background:white;border:1px solid #c8c0b3;border-radius:9px;padding:0 9px;color:var(--green);font-weight:680;min-width:0;line-height:1.25;font-variant-numeric:tabular-nums}.field input[aria-invalid=true]{border:2px solid #ac3014;background:#fff2ec}.row,.cols{display:grid;grid-template-columns:1.35fr .94fr .81fr;align-items:center;column-gap:13px}.cols{font-weight:650;color:var(--muted);font-size:13px;padding:0 0 6px}.row{padding:8px 0;border-top:1px solid var(--line);font-weight:650;font-size:15px}.row input{height:38px}.field span,.count{font-size:13px;font-weight:550;color:var(--muted);white-space:nowrap;flex-shrink:0}.row .field:last-child span{display:none}.row .field input{text-align:right}.hint,.note,details,footer{font-size:14px;color:#675b4e}.hint{margin:11px 0 0}.note{margin:17px 0 8px;max-width:93ch}details{margin:11px 0 21px;max-width:91ch}summary{font-weight:680;color:var(--green)}
+aside{background:#143f36;color:#fffdf4;border:0;padding:27px 28px}.hero{gap:14px;min-height:133px}.hero>div:first-child{min-width:0}.cap{font-weight:680;font-size:17px}.hero strong{display:block;font:normal clamp(40px,4.7vw,68px)/1.12 Georgia,serif;letter-spacing:-.04em;color:var(--acid);margin:8px 0 6px;overflow-wrap:anywhere;white-space:normal}.hero strong.wide{font-size:28px;word-break:normal}.hero small{display:block;color:#cadad1;font-size:13px}
+.ring{display:grid;flex-shrink:0;width:136px;align-items:center;justify-items:center}.ring svg,.ring div{grid-area:1/1}.ring svg{width:100%}.ring div{font-weight:600;line-height:1.4;text-align:center;font-size:14px;max-width:75%}.ring b{display:block;font-size:23px;font-weight:650;letter-spacing:-.7px}.ring b.wide{font-size:15px}
+#legend{margin:20px 0 21px}.legend{gap:12px;padding:8px 0;align-items:baseline;border-bottom:1px solid #ffffff27}.legend b{font-size:15px;font-weight:650;font-variant-numeric:tabular-nums;text-align:right}.legend>span{display:flex;gap:10px;align-items:baseline;font-size:15px}.legend i{border-radius:4px;display:inline-block;width:10px;height:10px;flex-shrink:0}
+.floor{background:#fff8e6;color:#30251e;border-radius:15px;padding:14px 16px}.floorL{gap:8px;flex-wrap:wrap;font-size:14px;font-weight:600}.floorL b{font-size:24px;letter-spacing:-.9px;white-space:normal;overflow-wrap:anywhere}#verdict{margin:6px 0 0;line-height:1.38;font-size:15px}.short{color:#8f2f24}.surplus{color:#16493e}.per{gap:10px;flex-wrap:wrap;font-size:14px;margin:21px 0 0}.per b{font-size:17px}#insight{color:#cedfd8;font-size:14px;margin:11px 0 0}#warn{font-weight:650;font-size:18px;color:#fff3ca}footer{padding:16px 0;border-top:1px solid var(--line);gap:10px}
+@media(max-width:980px){body{padding:0 23px}.layout{gap:11px}aside,section{padding:19px}.row,.cols{column-gap:8px}.ring{width:113px}.ring b{font-size:19px}.intro p{max-width:285px}.hero{min-height:119px}.hero strong{font-size:43px}.hero strong.wide{font-size:22px}}
+@media(max-width:817px){body{max-width:688px}.layout{grid-template-columns:1fr;gap:14px}.intro{display:block;margin:19px 0 14px}.intro p{max-width:none;margin:11px 0 0;font-size:15px}.ring{width:134px}.hero strong{font-size:55px}.tools{margin:14px 0}.tools button{padding:9px 11px}.params{gap:14px}.row,.cols{column-gap:13px}.row .field:last-child span{display:block}}
+@media(max-width:540px){body{padding:0 14px}header{font-size:12px;gap:10px;height:63px}header>span{max-width:35%;text-align:right}.brand{font-size:15px;gap:7px}.brand svg{width:30px}.tools{gap:8px;justify-content:space-between}.tools button{font-size:13px;padding:9px 8px}.tools svg{width:15px}.tools button:last-child{gap:6px}.intro p{font-size:14px}h1{font-size:39px}section,aside{padding:16px;border-radius:18px}h2{font-size:19px}.section{margin-bottom:13px}.triple{grid-template-columns:1.12fr .82fr 1fr;gap:6px}.triple>label,.cols{font-size:12px}.field input{padding:0 6px;font-size:16px}.field{gap:4px}.row,.cols{column-gap:7px;grid-template-columns:1.18fr 1fr .74fr}.row{font-size:13px;line-height:1.25;min-height:55px}.row .field:last-child span{display:none}.row .field span,.count{font-size:12px}.ring{width:104px}.ring b{font-size:17px}.hero{min-height:104px;gap:8px}.hero strong{font-size:40px}.hero small{font-size:12px}.legend b,.legend>span,.hint,.note,details,.per,#insight{font-size:13px}#legend{margin:15px 0 17px}.legend>span{gap:8px}.floor{padding:12px 14px}.floorL{font-size:13px}.floorL b{font-size:21px}footer{font-size:12px}}
+@media(max-width:359px){body{padding:0 9px}h1{font-size:36px}.row,.cols{column-gap:4px}.tools button{font-size:12px;padding:9px 5px}section,aside{padding:13px}.field input{padding:0 4px}.triple>label{font-size:11px}.hero strong{font-size:33px}.field span,.row .field span,.count{font-size:11px}.row{font-size:12px}.row .field input{padding:0 3px}.ring{width:96px}.ring b.wide{font-size:12px}}
+@page{size:A4;margin:11mm}
+@media print{html{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{max-width:none;padding:0}header{height:56px}.intro{display:block;margin:19px 0 17px}.intro p{max-width:none;margin-top:8px}h1{font-size:34px}.tools,details,footer{display:none}.layout{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}section,aside{padding:15px}.ring{width:95px}.hero strong{font-size:31px}.hero strong.wide{font-size:19px}.hero{gap:8px}.ring b{font-size:16px}.ring b.wide{font-size:11px}.row,.cols{column-gap:7px;grid-template-columns:1.15fr 1fr .77fr}.row{font-size:13px}.cols,.triple>label{font-size:12px}.row .field:last-child span{display:none}.field input{padding:0 4px;font-size:13px;height:32px}.triple{gap:6px}.legend>span,.legend b,.note,#verdict,.hint,.per,#insight{font-size:12px}.legend>span{gap:5px}.legend b{max-width:50%}.floor{padding:11px 12px}.floorL b{font-size:20px}h2{font-size:17px}.row .field span,.count{font-size:11px}.ring div{font-size:11px}}#calc{font-weight:680; color:var(--green);text-underline-offset:3px;display:inline-block}#calc:focus-visible{outline:2px solid #bc6e13;outline-offset:3px}@media print{#calc{display:none}}</style>
+</head><body>
+<header><div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#16493e"/><path d="M11 8H29V32L25 29L20 32L15 29L11 32Z" fill="#fff4d8"/><path d="M15 14H25M15 19H22M15 24H19" fill="none" stroke="#17493e" stroke-width="2.5"/><circle cx="27" cy="24" r="4.3" fill="#e99d5d"/></svg>Смета в кармане</div><span>Учебный пример</span></header>
+<main><div class="intro"><h1>Сколько стоит <em>час&nbsp;работы?</em></h1>
+<p>Посчитайте, сколько времени займёт серия роликов с&nbsp;публикациями и ведением канала.</p></div>
+<div class="tools"><button id="reset" type="button">↺ &nbsp;Вернуть пример</button><button type="button" id="print"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8V3h14v5M6 17H2v-7q0-2 2-2h16q2 0 2 2v7h-4M7 14h10v7H7zM17 11h2"/></svg> Печать / PDF</button></div>
+<div class="layout"><div class="params">
+<section class="terms">
+<div class="section"><span>01</span><h2>Условия заказа</h2></div>
+<div class="triple">
+<label>Весь пакет, ₽<span class="field"><input id="f0" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="9999999" value="18000" aria-label="Весь пакет, ₽"></span></label><label>Роликов<span class="field"><input id="f1" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="999" value="10" aria-label="Роликов"></span></label><label>Цель, ₽/ч<span class="field"><input id="f2" type="text" inputmode="numeric" autocomplete="off" data-min="1" data-max="99999" value="900" aria-label="Цель, ₽/ч"></span></label>
+</div>
+</section>
+<section>
+<div class="section"><span>02</span><h2>Что входит в работу</h2></div>
+<div class="items"><div class="cols" aria-hidden="true"><div>Задача</div><div>Объём</div><div>Минут на ед.</div></div>
+<div class="row"><label for="f3">План съёмки</label><span class="count"></span><span class="field"><input id="f3" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="10" aria-label="План на ролик, минут"><span>мин</span></span></div><div class="row"><label for="f4">Монтаж и правки</label><span class="count"></span><span class="field"><input id="f4" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="65" aria-label="Монтаж с правками на ролик, минут"><span>мин</span></span></div><div class="row"><label for="f6">Публикации</label><span class="field"><input id="f5" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="20" value="2" aria-label="Площадок на ролик"><span>площ.</span></span><span class="field"><input id="f6" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="6" aria-label="Публикация на одной площадке, минут"><span>мин</span></span></div><div class="row"><label for="f8">Отдельные посты</label><span class="field"><input id="f7" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="3" aria-label="Отдельных постов"><span>шт.</span></span><span class="field"><input id="f8" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="25" aria-label="Подготовка поста, минут"><span>мин</span></span></div><div class="row"><label for="f10">Ответы в канале</label><span class="field"><input id="f9" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="366" value="10" aria-label="Дней с ответами"><span>дн.</span></span><span class="field"><input id="f10" type="text" inputmode="numeric" autocomplete="off" data-min="0" data-max="999" value="10" aria-label="Ответы в день, минут"><span>мин</span></span></div>
+</div>
+<p class="hint">Для монтажа учтите правки и выгрузку файла. Если какой-то работы нет, укажите ноль минут.</p>
+</section>
+</div>
+<aside aria-label="Результат расчёта">
+<div id="warn" role="alert" hidden></div>
+<div id="valid">
+<div class="hero"><div><div class="cap">Ставка за час</div><strong id="actual">—</strong><small>Без вычета налогов и комиссий</small></div>
+<div class="ring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="51" fill="none" stroke="#ffffff26" stroke-width="10"/><g id="parts" transform="rotate(-90 60 60)"></g></svg><div id="clock">—</div></div>
+</div>
+<div id="legend"></div>
+<div class="floor"><div class="floorL"><div>Цена пакета при вашей ставке</div><b id="need">—</b></div><p id="verdict" aria-live="polite"></p></div>
+<div class="per"><span>Цена одного ролика в пакете</span><b id="unit">—</b></div><p id="insight"></p>
+</div></aside></div>
+<div class="note">Вымышленный заказ. Поменяйте число площадок и сравните, сколько времени уйдёт на публикации. Перезагрузка страницы вернёт исходные значения. <a href="https://korenimbiryaa74-create.github.io/smeta-v-karmane/#video" id="calc">Составить смету на монтаж&nbsp;↗</a></div>
+<details><summary>Как устроен расчёт</summary><p>Стоимость часа равна цене пакета, умноженной на 60 и делённой на все минуты работы. Размещения считаются отдельно для каждой площадки. Каждый пост в таблице — отдельный материал для канала сверх серии роликов.</p><p>Минимальная цена при заданной ставке округляется вверх до целого рубля. В сравнении используется полное значение. Время оценочное. Ожидание согласования и прочие расходы не учитываются.</p></details>
+</main><footer><span>Смета в кармане</span><span>Данные остаются в этой вкладке</span></footer>
+<script>'use strict';
+const $=id=>document.getElementById(id);
+const fields=[...document.querySelectorAll('input')];
+const colors=["#ebfe83","#73dfca","#ffac75","#dac1fa","#fcda79"];
+const titles=['План съёмки','Монтаж и правки','Публикации','Отдельные посты','Ответы в канале'];
+const toNumber=new Intl.NumberFormat('ru-RU',{useGrouping:true,maximumFractionDigits:2});
+const n=x=>toNumber.format(x);
+const price=x=>n(x)+' ₽';
+const clock=m=>m<60?n(m)+' мин':n(Math.floor(m/60))+' ч'+(m%60?' '+m%60+' мин':'');
+const word=(q,a,b,c)=>q%100>=11&&q%100<=14?c:q%10===1?a:q%10>=2&&q%10<=4?b:c;
+function cost([fee,qty,goal,plan,cut,platforms,post,extras,write,days,reply]){
+ const tasks=[qty*plan,qty*cut,qty*platforms*post,extras*write,days*reply],mins=tasks.reduce((a,b)=>a+b,0);
+ const target=Math.ceil(goal*mins/60);
+ return {tasks,mins,target,rate:mins?fee*60/mins:null,unit:fee/qty,diff:fee-target};
+}
+function sync(){
+ const values=[],bad=[];
+ for(const field of fields){
+  const raw=field.value.trim(),v=Number(raw);
+  const ok=/^(?:[0-9]+|[0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+)$/.test(raw);
+  const val=ok?Number(raw.replace(/\s/g,'')):v;
+  if(!ok||val<Number(field.dataset.min)||val>Number(field.dataset.max))bad.push(field);
+  field.setAttribute('aria-invalid',bad.includes(field)?'true':'false');values.push(val);
+ }
+ const [fee,qty,goal,plan,cut,platforms,post,extras,write,days,reply]=values;
+ document.querySelectorAll('.count').forEach(e=>e.textContent=bad.includes(fields[1])?'—':qty+' '+word(qty,'ролик','ролика','роликов'));
+ if(bad.length){
+  const first=bad[0];$('warn').textContent='Проверьте поле «'+first.getAttribute('aria-label')+'». Введите целое число от '+n(+first.dataset.min)+' до '+n(+first.dataset.max)+'.';
+  $('warn').hidden=false;$('valid').hidden=true;$('print').disabled=true;return;
+ }
+ $('print').disabled=false;$('warn').hidden=true;$('valid').hidden=false;
+ const {tasks,mins,target,rate,unit,diff}=cost(values);
+ $('actual').textContent=rate===null?'—':price(rate);
+ $('actual').classList.toggle('wide',rate!==null&&rate>=10000);
+ $('clock').innerHTML='<b class="'+(mins>=60000?'wide':'')+'">'+n(Math.floor(mins/60))+' ч</b>'+mins%60+' мин';
+ let offset=0;
+ $('parts').innerHTML=tasks.map((v,i)=>{
+  if(!v)return '';
+  const c=2*Math.PI*51;
+  const length=c*v/mins;
+  const inner=length-(v===mins?0:Math.min(length*.08,3.8));
+  const tag='<circle cx="60" cy="60" r="51" fill="none" stroke="'+colors[i]+'" stroke-width="10" stroke-dasharray="'+inner+' '+(c-inner)+'" stroke-dashoffset="'+(-offset)+'"/>';
+  offset+=length;return tag;
+ }).join('');
+ const jobs=qty*platforms;
+ $('legend').innerHTML=titles.map((title,i)=>'<div class="legend"><span><i style="background:'+colors[i]+'"></i>'+title+(i===2?' · '+n(jobs):'')+'</span><b>'+clock(tasks[i])+'</b></div>').join('');
+ $('need').textContent=price(target);$('unit').textContent=price(unit);
+ $('verdict').className=diff<0?'short':'surplus';
+ $('verdict').textContent=!mins?'Укажите время хотя бы для одной задачи.':diff<0?'До цели в '+n(goal)+' ₽/ч не хватает '+price(-diff)+' за пакет.':diff>0?'На '+price(diff)+' больше минимума при ставке '+n(goal)+' ₽/ч.':'Пакет покрывает целевую ставку '+n(goal)+' ₽/ч.';
+ const free=Math.floor(fee*60/goal)-(mins-qty*cut);
+ $('insight').textContent=!mins?'Добавьте время, чтобы узнать ставку.':free<0?'Даже без монтажа остальные задачи уже превышают доступные '+clock(Math.floor(fee*60/goal))+'.':'При том же бюджете и цели '+n(goal)+' ₽/ч на монтаж с правками есть '+Math.floor(free/qty)+' мин на ролик.';
+}
+document.addEventListener('input',sync);
+$('reset').addEventListener('click',()=>{fields.forEach(f=>f.value=f.defaultValue);sync()});
+$('print').addEventListener('click',()=>{sync();if(!$('valid').hidden)window.print()});
+sync();</script></body></html>
