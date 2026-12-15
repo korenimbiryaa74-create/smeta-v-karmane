@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Скидка и наценка · Локализация видео • Даниил Старостин</title>
+<meta name="description" content="Один учебный ролик на двух языках. Переключайте графику, диктора и титры прямо во время просмотра.">
+<meta name="color-scheme" content="light">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#10214b;--blue:#193fa1;--mute:#53617a;--red:#d63e1d;--lime:#dbfa66;--paper:#fffdf6;--line:#c9cdd1}
+body{margin:0;color:var(--ink);font:17px/1.53 Arial,Helvetica,sans-serif;background:var(--paper);min-height:100svh}
+button,a{font:inherit;color:inherit;cursor:pointer;text-underline-offset:.2em}
+button{border:0;background:none;text-align:left}
+:focus-visible{outline:3px solid #009778;outline-offset:4px}
+main{width:min(1090px,93%);margin:0 auto}
+header,footer,.tab,.meta,.files,.g{display:flex;align-items:center}
+header,footer{justify-content:space-between;font-size:14px;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+header a{font-weight:bold;text-decoration:none}
+.g{font-weight:bold;gap:10px}
+.g i{width:26px;height:26px;display:grid;place-items:center;background:var(--blue);color:white;transform:rotate(-8deg);border-radius:5px;font:900 20px/1 Arial}
+article{display:grid;grid-template-columns: minmax(0, .9fr) minmax(0,1.1fr);align-items:center;gap:clamp(35px,6vw,82px);padding:clamp(22px,4vh,58px) 2%}
+figure{margin:0;align-self:stretch;display:flex;align-items:center;justify-content:center;position:relative;background-image:linear-gradient(to right,#dee4e7 1px,transparent 1px),linear-gradient(to bottom,#dee4e7 1px,transparent 1px);background-size:22px 22px;background-position:50%;border:1px solid #dfe5e7;border-radius:20px}
+.frame{aspect-ratio:9/16;width:min(87%,max(286px,calc((100svh - 189px)*.5625)));position:relative;background:var(--blue);border-radius:15px;overflow:hidden;box-shadow:0 12px 36px #15275622}
+video{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+video[hidden]{display:none}
+h1{font-size:clamp(44px,5.25vw,68px);line-height:1.04;letter-spacing:-.055em;margin:15px 0 18px;font-weight:800}
+h1 b{display:inline-block;background:linear-gradient(transparent 65%,var(--lime) 65%,var(--lime) 96%,transparent 96%);font-weight:inherit}
+p{margin:0 0 18px}
+.kicker{margin:0;letter-spacing:.145em;font-size:12px;font-weight:bold;color:var(--blue);text-transform:uppercase}
+.meta{gap:9px;color:var(--mute);font-size:14px;flex-wrap:wrap}
+.meta span+span:before{content:'·';margin-right:9px}
+.tab{padding:4px;gap:3px;background:#e8eaf0;border-radius:13px;width:100%;margin-bottom:20px}
+.tab button{width:50%;font-weight:700;text-align:center;padding:11px 8px;border-radius:10px;font-size:17px;color:#415071}
+.tab button[aria-pressed=true]{color:white;background:var(--blue);box-shadow:0 2px 6px #193fa12e}
+.cues{display:grid;grid-template-columns:1fr;gap:0;margin:20px 0 15px}
+.cues button{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.cues button:last-of-type{border-bottom:1px solid var(--line)}
+.cues time{font:bold 14px/1.4 Consolas,monospace;color:var(--blue)}
+.cues b{flex:1}
+.cues span{font-size:16px;line-height:1;width:24px;text-align:center}
+.cues button:hover span,.cues button[aria-current=true] span{color:white;background:var(--blue);border-radius:3px;padding:4px 0}
+.files{gap:26px;flex-wrap:wrap;margin:15px 0 11px;font-size:15px;color:var(--blue);font-weight:700}
+.files a:hover,header a:hover{color:var(--red)}
+small{display:block;font-size:13px;color:var(--mute)}
+footer{border:0;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer a{text-align:right}
+@media(min-width:741px) and (max-height:810px){
+article{padding:18px 2%} header,footer{padding:13px 0} h1{font-size:clamp(43px,4.2vw,56px);margin:10px 0 15px}p{margin-bottom:14px}
+.cues button{padding:8px 0}.tab{margin-bottom:15px}
+}
+@media(max-width:740px){
+main{width:min(94%,500px)}
+header{font-size:13px;padding:14px 0}article{display:flex;flex-direction:column;gap:0;padding:17px 0}
+section{display:contents}figure{order:2;width:100%;border-radius:14px;padding:0}
+.frame{width:min(86%,max(194px,calc((100svh - 256px)*.5625)));border-radius:10px}
+.kicker{display:none}h1{order:0;font-size:clamp(27px,6.8vw,40px);margin:0 0 14px;letter-spacing:-.04em;text-align:center}h1 br{display:none}
+.tab{order:1;margin-bottom:12px}.tab button{padding:8px}p,.meta,.cues,.files,small{order:3;align-self:stretch}
+#summary{font-size:15px;margin:17px 0 10px}.meta{margin-bottom:0;font-size:13px}
+.cues{margin:12px 0 8px}.cues button{font-size:15px}
+footer{font-size:12px;padding-top:14px}.files{margin:12px 0}
+}
+@media(max-width:389px){.g i{display:none}.tab button{font-size:15px}.files{gap:15px;font-size:14px}}
+</style></head>
+<body><main>
+<header><div class="g"><i aria-hidden="true">%</i> Даниил Старостин</div><a href="reels.html">Другие ролики ↗</a></header>
+<article>
+<figure><div class="frame">
+<video id="ru" lang="ru" controls playsinline preload="auto" aria-label="Учебный ролик на русском языке" src="Notebook-preview.mp4"></video>
+<video id="en" lang="en" controls playsinline preload="auto" hidden aria-label="Educational video in English" src="Notebook-EN.mp4"></video>
+</div></figure>
+<section>
+<p class="kicker">Локализация учебного видео</p>
+<h1>Один урок.<br> <b>Два языка.</b></h1>
+<p id="summary">Если цену снизить на 20%, а потом поднять на 20%, сколько получится? Переключайте язык прямо во время просмотра. Вместе с голосом меняются графика и титры.</p>
+<div class="tab" role="group" aria-label="Язык видео">
+<button data-l="ru" aria-pressed="true">Русский</button>
+<button data-l="en" lang="en" aria-pressed="false">English</button>
+</div>
+<p class="meta"><span>20 секунд</span><span>1080 × 1920</span><span>30 кадров/с</span></p>
+<div class="cues" aria-label="Перейти к моменту">
+<button data-t="0"><time datetime="PT0S">00:00</time><b>Скидка и наценка</b><span aria-hidden="true">▷</span></button>
+<button data-t="8.22"><time datetime="PT8.22S">00:08</time><b>От чего берём 20%</b><span aria-hidden="true">▷</span></button>
+<button data-t="14.87"><time datetime="PT14.87S">00:15</time><b>Как вернуть исходную цену</b><span aria-hidden="true">▷</span></button>
+</div>
+<div class="files">
+<a id="clip" href="Notebook-preview.mp4" download>↓ Видео MP4 · RU</a>
+<a id="subs" hidden download>↓ Субтитры SRT · RU</a>
+</div>
+<small>Оригинальная анимация и музыка. Оба голоса синтезированы. В SRT — реплики диктора, на экране — ключевые шаги.</small>
+<noscript><a href="Notebook-EN.mp4">English MP4</a></noscript>
+</section>
+</article>
+<footer><span>Учебная работа · 2026</span><a href="turns.html">3D-анимация в Blender ↗</a></footer>
+</main><script>
+"use strict";
+const captions={ru:"1\n00:00:00,050 --> 00:00:01,700\nСкинули 20%.\n\n2\n00:00:01,767 --> 00:00:03,580\nПотом прибавили 20%.\n\n3\n00:00:03,650 --> 00:00:04,825\nПолучилась та же цена?\n\n4\n00:00:05,033 --> 00:00:06,520\nБлокнот стоил 100 рублей.\n\n5\n00:00:06,600 --> 00:00:08,070\nСо скидкой — 80.\n\n6\n00:00:08,220 --> 00:00:11,190\nНо теперь 20% берём от новой цены.\n\n7\n00:00:11,335 --> 00:00:13,020\nЭто всего 16 рублей!\n\n8\n00:00:13,160 --> 00:00:14,695\nПолучается 96.\n\n9\n00:00:14,830 --> 00:00:16,500\nА чтобы снова получить 100,\n\n10\n00:00:16,500 --> 00:00:18,190\nприбавить надо целую четверть.\n\n11\n00:00:18,250 --> 00:00:19,787\n25%.\n",en:"1\n00:00:00,210 --> 00:00:01,520\n20% off.\n\n2\n00:00:01,580 --> 00:00:03,100\nThen 20% back on.\n\n3\n00:00:03,510 --> 00:00:04,750\nSame price as before?\n\n4\n00:00:04,850 --> 00:00:06,575\nA notebook costs 100 rubles.\n\n5\n00:00:06,650 --> 00:00:08,038\nNow it’s down to 80.\n\n6\n00:00:08,340 --> 00:00:10,900\nBut that 20% is based on the new price.\n\n7\n00:00:11,220 --> 00:00:12,850\nSo we add just 16.\n\n8\n00:00:13,050 --> 00:00:14,800\nThat takes us to 96.\n\n9\n00:00:15,079 --> 00:00:16,415\nTo get back to 100,\n\n10\n00:00:16,415 --> 00:00:17,865\nadd a quarter of 80.\n\n11\n00:00:18,145 --> 00:00:19,789\nThat’s 25%.\n"};
+const get=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const lang=all('[data-l]'),steps=all('[data-t]'),clip=get('#clip'),subs=get('#subs');
+const srt={};let here=get('#ru'),serial=0;
+for(const k of ['ru','en']) srt[k]=URL.createObjectURL(new Blob([captions[k]],{type:'application/x-subrip;charset=utf-8'}));
+function glow(){
+ let m=-1;
+ for(let i=0;i<steps.length;i++) if(+steps[i].dataset.t<=here.currentTime)m=i;
+ steps.forEach((s,i)=>s.setAttribute('aria-current',String(!here.paused&&i===m)));
+}
+function describe(){
+ const k=here.id,L=k.toUpperCase();
+ for(const a of lang)a.setAttribute('aria-pressed',String(a.dataset.l===k));
+ clip.href=here.src;clip.download='Notebook-'+L+'.mp4';clip.textContent='↓ Видео MP4 · '+L;
+ subs.href=srt[k];subs.download='Notebook-'+L+'.srt';subs.textContent='↓ Субтитры SRT · '+L;subs.hidden=false;
+ glow();
+}
+function seekTo(t,play){
+ const v=here, key=++serial;
+ function now(){
+  if(key!==serial||v!==here)return;
+  v.currentTime=Math.max(0,Math.min(v.duration-.04,t));
+  if(play)v.play().catch(()=>{});
+  glow();
+ }
+ if(v.readyState)now();else{v.addEventListener('loadedmetadata',now,{once:true});v.load()}
+}
+function change(k){
+ const next=get('#'+k);if(!next||next===here)return;
+ const t=here.ended?0:here.currentTime,p=!here.paused;
+ here.pause();next.muted=here.muted;next.volume=here.volume;next.playbackRate=here.playbackRate;
+ here.hidden=true;here=next;here.hidden=false;
+ describe();seekTo(t,p);
+}
+for(const v of all('video'))for(const e of ['timeupdate','pause','play','ended'])v.addEventListener(e,glow);
+for(const a of lang)a.addEventListener('click',()=>change(a.dataset.l));
+for(const s of steps)s.addEventListener('click',()=>seekTo(+s.dataset.t,true));
+describe();if(location.hash==='#en')change('en');
+</script>
+</body></html>
