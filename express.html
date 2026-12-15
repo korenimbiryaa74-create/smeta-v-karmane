@@ -125,7 +125,13 @@ function show(mode,manual=false){
  frame.title='Почта белых ночей, '+a.w+' на '+a.h+' пикселей';
  frame.width=a.w;frame.height=a.h;
  frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
- frame.srcdoc=a.html.replace('courier.png',png).replace('if (window.matchMedia &&',manual?'if (false &&':'if (window.matchMedia &&');
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const unit=a.html.replace('courier.png',png);
+ if(!manual && reduced){
+  frame.srcdoc=unit.replace('if (actor.complete) play();\nelse actor.onload = play;', 'pose(35);');
+ }else{
+  frame.srcdoc=manual?unit.replace('if (window.matchMedia &&','if (false &&'):unit;
+ }
  stage.appendChild(frame);
  for(const el of cards)el.setAttribute('aria-pressed',el.dataset.name===mode?'true':'false');
  qs('#size').textContent=a.w+' × '+a.h+' px   ·   ZIP '+a.bytes.toLocaleString('ru-RU')+' байт';
