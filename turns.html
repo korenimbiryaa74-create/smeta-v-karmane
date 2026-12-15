@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Тая · Поворот на месте — Даниил Старостин</title>
+<style>
+*{box-sizing:border-box}html{background:#07121b;color:#eff4f4;font:16px/1.5 "Segoe UI",system-ui,sans-serif;--mint:#84e0ca;--muted:#aac1cc}
+body{margin:0}main{max-width:1150px;margin:auto;padding:18px clamp(14px,4.2vw,50px) 36px}
+header,footer,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{padding-bottom:17px;border-bottom:1px solid #26404f}header strong{letter-spacing:.025em}header strong:before{content:'';display:inline-block;width:.35em;height:.84em;background:#fa9866;box-shadow:.55em 0 var(--mint);margin-right:1.04em;vertical-align:-.005em}
+h1{font-size:clamp(28px,4.45vw,55px);font-weight:620;letter-spacing:-.043em;line-height:1.09;margin:0}.line{margin:23px 0 20px;align-items:baseline}
+span,footer,small{color:var(--muted)}small{font-size:14px}a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+button{color:#dbe9f0;background:transparent;border:1px solid #36505e;border-radius:20px;cursor:pointer;font:600 14px/1.35 "Segoe UI",system-ui,sans-serif;padding:9px 16px}
+button:hover,a:hover{color:#ffb187}button:focus-visible,video:focus-visible,a:focus-visible{outline:3px solid #e8ab77;outline-offset:3px}
+#language{font-size:13px;border-width:0;color:var(--mint);padding:11px 6px}
+figure{margin:0;background:#091620;border:1px solid #1f3541;overflow:hidden;border-radius:15px}
+video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+nav{display:grid;grid-template-columns:repeat(4,1fr);margin:14px 0 18px;gap:9px}
+nav button{line-height:1.2;min-height:44px;padding:10px 6px}
+nav button[aria-pressed=true]{color:#05261e;background:var(--mint);border-color:var(--mint)}nav button:nth-child(2n)[aria-pressed=true]{background:#ffad7e;border-color:#ffad7e;color:#321b11}
+p{margin:10px 0;max-width:82ch;font-size:clamp(16px,1.67vw,19px)}.method{color:var(--muted);max-width:88ch;font-size:15px}
+footer{border-top:1px solid #26404f;margin-top:23px;padding-top:20px}
+footer div{display:flex;gap:24px;flex-wrap:wrap}
+@media(min-width:950px) and (max-height:840px){main{max-width:min(1070px,160vh);padding-top:8px}header{padding-bottom:7px}.line{margin:12px 0 15px}h1{font-size:37px}figure{max-width:min(100%,calc((100vh - 219px)*1.7778));margin:auto}}
+@media(max-width:680px){nav{grid-template-columns:1fr 1fr}.line{gap:7px;margin:17px 0}main{padding-top:5px}header{font-size:15px;padding-bottom:5px;gap:6px}footer{gap:12px}figure{border-radius:8px}footer div{gap:14px}nav button{font-size:13px}}
+</style></head>
+<body><main>
+<header><strong data-en="Daniil Starostin">Даниил Старостин</strong><button id="language" type="button" aria-label="English">English</button></header>
+<div class="line"><h1 data-en="Taya · Turn in place">Тая · Поворот на месте</h1><span>Blender 5.3 &nbsp; / &nbsp; 30 fps &nbsp; / &nbsp; 10.6 s</span></div>
+<figure><video controls playsinline preload="auto" width="1920" height="1080" aria-label="Повороты персонажа на 90 градусов" aria-describedby="description" src="Taya-turns.mp4"></video></figure>
+<nav aria-label="Показать фрагмент">
+<button type="button" data-frame="0" aria-pressed="true" data-en="Left 90° · 1×">Влево 90° · 1×</button>
+<button type="button" data-frame="56" aria-pressed="false" data-en="Right 90° · 1×">Вправо 90° · 1×</button>
+<button type="button" data-frame="112" aria-pressed="false" data-en="Left 90° · 0.5×">Влево 90° · 0,5×</button>
+<button type="button" data-frame="215" aria-pressed="false" data-en="Right 90° · 0.5×">Вправо 90° · 0,5×</button>
+</nav>
+<p id="description" data-en="Two in-place turns on a 53-bone character rig. The head leads, the chest follows and the hips settle after the second step. The bars mark foot contact with the floor.">Два поворота на месте. Тая сначала поворачивает голову, за ней разворачиваются плечи. Второй шаг гасит движение. На полосках внизу видно, когда каждая стопа касается пола.</p>
+<p class="method" data-en="Personal study. Blender and Python with AI assistance, keyframed poses and two-bone leg IK. Root rotation without translation. Reviewed in Blender, no engine integration shown. Footsteps and cloth foley only.">Демонстрационная работа на собственном персонаже. Скелет из 53 костей, ключевые позы и обратная кинематика ног. Корневая кость вращается на месте. Использованы Blender, Python и ИИ. Проверено в Blender. В ролике слышны только шаги и шорох одежды.</p>
+<footer><div><a href="taya.html" data-en="Character model">Модель Таи</a><a href="iris.html" data-en="Creature animation">Анимация котёнка</a></div>
+<a href="Taya-turns.mp4" data-en="Open video · MP4">Открыть видео · MP4</a></footer>
+</main>
+<script>
+const player=document.querySelector('video'),lang=document.getElementById('language'),btn=[...document.querySelectorAll('nav button')],both=[...document.querySelectorAll('[data-en]')];
+for(const el of both)el.dataset.ru=el.textContent;
+function language(value){
+ const eng=value==='en';
+ document.documentElement.lang=value;document.title=eng?'Taya · Turn in place — Daniil Starostin':'Тая · Поворот на месте — Даниил Старостин';
+ for(const el of both)el.textContent=el.dataset[value];
+ lang.textContent=eng?'Русский':'English';lang.setAttribute('aria-label',lang.textContent);
+ document.querySelector('nav').setAttribute('aria-label',eng?'Play segment':'Показать фрагмент');
+ player.setAttribute('aria-label',eng?'Character pivots, 90 degrees in either direction':'Повороты персонажа на 90 градусов')
+}
+language(location.hash==='#en'?'en':'ru');
+lang.onclick=()=>language(document.documentElement.lang==='ru'?'en':'ru');
+function highlight(){const frame=Math.round(player.currentTime*30);const active=btn.filter(b=>Number(b.dataset.frame)<=frame).at(-1);for(const b of btn)b.setAttribute('aria-pressed',String(b===active))}
+for(const b of btn)b.onclick=()=>{player.currentTime=(Number(b.dataset.frame)+.05)/30;highlight();player.play().catch(()=>player.focus())};
+for(const e of ['timeupdate','seeked','ended','loadeddata'])player.addEventListener(e,highlight)
+</script></body></html>
